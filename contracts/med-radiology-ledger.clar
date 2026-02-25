@@ -1,4 +1,4 @@
-med-radiology-ledger
+
 ;; med-radiology-ledger
 ;; <add a description here>
 
